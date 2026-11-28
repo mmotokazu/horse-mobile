@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-11-29 08:52:13",
+    "last_updated": "2026-11-29 08:52:45",
     "total_active_horses": 28,
     "version": "1.0.0"
   },
@@ -732,7 +732,7 @@
           "place": "東京",
           "round": "9",
           "race_name": "レジェンドジョッキーC",
-          "race_class": "特別/その他",
+          "race_class": "2勝クラス",
           "distance_raw": "芝2400m",
           "surface": "芝",
           "rank": 1,

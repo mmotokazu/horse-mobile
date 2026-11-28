@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-11-29 08:31:24",
+    "last_updated": "2026-11-29 08:42:07",
     "total_active_horses": 28,
     "version": "1.0.0"
   },
@@ -70,9 +70,9 @@
       "horse_name": "インシオン",
       "club": "シルクホースクラブ",
       "facility": "ノーザンファームしがらき",
-      "target_race": "第4回新潟開催のＤ1,800ⅿ戦",
-      "jockey": "松本大輝騎手",
-      "mention_date": "2026/10/01",
+      "target_race": "12月の中京開催",
+      "jockey": "",
+      "mention_date": "2026/11/13",
       "sort_key": "9999-99-99",
       "date_badge": "",
       "is_this_week": false,
@@ -145,7 +145,7 @@
         "facility": "ノーザンファームしがらき",
         "trainer": "栗東・藤原英昭",
         "weight": "555kg",
-        "target_race": "第4回新潟開催のＤ1,800ⅿ戦"
+        "target_race": "12月の中京開催"
       },
       {
         "horse_name": "エターナルバラード",
@@ -1297,8 +1297,8 @@
       "latest_date": "2026/11/27",
       "weight": "555kg",
       "snippet": "調教主任「この中間は坂路コースを15-15程度のペースで登坂し、終いはハロン14秒まで脚を伸ばしています。しっかり乗り込めていることで、緩さは少しずつ解消してきましたし、この馬なりに逞しさも増し...",
-      "target_race": "第4回新潟開催のＤ1,800ⅿ戦",
-      "target_jockey": "松本大輝騎手",
+      "target_race": "12月の中京開催",
+      "target_jockey": "",
       "target_sort_key": "9999-99-99",
       "target_date_badge": "",
       "races": [

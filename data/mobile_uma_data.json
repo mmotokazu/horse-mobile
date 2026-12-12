@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-12 18:59:30",
+    "last_updated": "2026-12-12 19:00:43",
     "total_active_horses": 28,
     "version": "1.0.0"
   },
@@ -927,7 +927,7 @@
           "place": "阪神",
           "round": "9",
           "race_name": "エリカ賞",
-          "race_class": "特別/その他",
+          "race_class": "1勝クラス",
           "distance_raw": "芝2000m",
           "surface": "芝",
           "rank": 1,

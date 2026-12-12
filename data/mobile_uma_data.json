@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-12 19:00:43",
+    "last_updated": "2026-12-12 19:00:55",
     "total_active_horses": 28,
     "version": "1.0.0"
   },
@@ -3609,7 +3609,7 @@
           "place": "船橋",
           "round": "10",
           "race_name": "犬吠埼賞",
-          "race_class": "特別/その他",
+          "race_class": "地方",
           "distance_raw": "ダ1600m",
           "surface": "ダート",
           "rank": 3,

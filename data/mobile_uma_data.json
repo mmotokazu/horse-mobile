@@ -1,15 +1,53 @@
 {
   "metadata": {
-    "last_updated": "2026-12-19 14:13:36",
+    "last_updated": "2026-12-19 19:03:28",
     "total_active_horses": 28,
     "version": "1.0.0"
   },
+  "zekken_reminders": [
+    {
+      "id": "2026-11-08_ルージュアストレア_二本松特別",
+      "club": "東サラ",
+      "horse_name": "ルージュアストレア",
+      "race_date": "2026-11-08",
+      "place": "福島",
+      "race_name": "二本松特別",
+      "rank": 8,
+      "reasons": [
+        "特別レース"
+      ],
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-25",
+      "days_left": 6,
+      "period_note": "12月募集（上旬開始〜23日頃締切）",
+      "status": "pending",
+      "deferred_ym": null
+    },
+    {
+      "id": "2026-11-14_ルージュアズライト_フルーツラインC",
+      "club": "東サラ",
+      "horse_name": "ルージュアズライト",
+      "race_date": "2026-11-14",
+      "place": "福島",
+      "race_name": "フルーツラインC",
+      "rank": 14,
+      "reasons": [
+        "特別レース"
+      ],
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-25",
+      "days_left": 6,
+      "period_note": "12月募集（上旬開始〜23日頃締切）",
+      "status": "pending",
+      "deferred_ym": null
+    }
+  ],
   "this_week_horses": [
     {
       "horse_name": "インシオン",
       "club": "シルクホースクラブ",
       "facility": "栗東トレセン",
-      "target_race": "12月20日 中京3歳上1勝C・ダ1800m",
+      "target_race": "12月20日 中京6R 3歳上1勝C・ダ1800m",
       "jockey": "松本大輝騎手",
       "mention_date": "2026/12/20",
       "sort_key": "2026-12-20",
@@ -22,7 +60,7 @@
       "horse_name": "インシオン",
       "club": "シルクホースクラブ",
       "facility": "栗東トレセン",
-      "target_race": "12月20日 中京3歳上1勝C・ダ1800m",
+      "target_race": "12月20日 中京6R 3歳上1勝C・ダ1800m",
       "jockey": "松本大輝騎手",
       "mention_date": "2026/12/20",
       "sort_key": "2026-12-20",
@@ -111,7 +149,7 @@
         "facility": "栗東トレセン",
         "trainer": "栗東・藤原英昭",
         "weight": "564kg",
-        "target_race": "12月20日 中京3歳上1勝C・ダ1800m"
+        "target_race": "12月20日 中京6R 3歳上1勝C・ダ1800m"
       },
       {
         "horse_name": "オレオール",
@@ -1526,7 +1564,7 @@
       "latest_date": "2026/12/16",
       "weight": "564kg",
       "snippet": "調教助手「先週末はプール調教で体をシェイプアップさせつつ、ＣＷコースで併せて追い切りを行いました。道中はインシオンが2歳1勝クラスの馬を4馬身ほど誘導する形から、直線では外目を通って脚を伸ばすと...",
-      "target_race": "12月20日 中京3歳上1勝C・ダ1800m",
+      "target_race": "12月20日 中京6R 3歳上1勝C・ダ1800m",
       "target_jockey": "松本大輝騎手",
       "target_sort_key": "2026-12-20",
       "target_date_badge": "12/20",
@@ -1678,7 +1716,7 @@
         {
           "date": "2026/12/20",
           "place": "中京",
-          "round": "",
+          "round": "6",
           "race_name": "3歳上1勝C",
           "race_class": "1勝クラス",
           "distance_raw": "ダ1800m",

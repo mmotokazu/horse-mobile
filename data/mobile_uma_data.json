@@ -1,47 +1,10 @@
 {
   "metadata": {
-    "last_updated": "2026-12-19 19:03:28",
+    "last_updated": "2026-12-19 19:08:50",
     "total_active_horses": 28,
     "version": "1.0.0"
   },
-  "zekken_reminders": [
-    {
-      "id": "2026-11-08_ルージュアストレア_二本松特別",
-      "club": "東サラ",
-      "horse_name": "ルージュアストレア",
-      "race_date": "2026-11-08",
-      "place": "福島",
-      "race_name": "二本松特別",
-      "rank": 8,
-      "reasons": [
-        "特別レース"
-      ],
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-25",
-      "days_left": 6,
-      "period_note": "12月募集（上旬開始〜23日頃締切）",
-      "status": "pending",
-      "deferred_ym": null
-    },
-    {
-      "id": "2026-11-14_ルージュアズライト_フルーツラインC",
-      "club": "東サラ",
-      "horse_name": "ルージュアズライト",
-      "race_date": "2026-11-14",
-      "place": "福島",
-      "race_name": "フルーツラインC",
-      "rank": 14,
-      "reasons": [
-        "特別レース"
-      ],
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-25",
-      "days_left": 6,
-      "period_note": "12月募集（上旬開始〜23日頃締切）",
-      "status": "pending",
-      "deferred_ym": null
-    }
-  ],
+  "zekken_reminders": [],
   "this_week_horses": [
     {
       "horse_name": "インシオン",

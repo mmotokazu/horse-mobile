@@ -95,6 +95,7 @@ if not app_data:
     st.stop()
 
 metadata = app_data.get("metadata", {})
+arima_ticket_alert = app_data.get("arima_ticket_alert")
 this_week_horses = app_data.get("this_week_horses", [])
 upcoming_calendar = app_data.get("upcoming_calendar", [])
 kanban = app_data.get("kanban", {})
@@ -225,6 +226,57 @@ current_nav_tab = st.radio(
 # 【画面1】🎯 出走予定 ＆ 動向ボード
 # ====================================================
 if current_nav_tab == NAV_TABS[0]:
+    # 0. 🎁 ゼッケンプレゼント申込リマインダー（未申込がある場合のみ表示）
+    zekken_list = app_data.get("zekken_reminders", [])
+    if zekken_list:
+        z_rows_html = ""
+        for zr in zekken_list:
+            z_theme = get_club_theme(zr.get("club", ""))
+            d_left = zr.get("days_left", 0)
+            d_txt = "本日締切!" if d_left == 0 else f"あと{d_left}日"
+            z_rows_html += (
+                f'<div style="background:white; border-left:4px solid {z_theme["border"]}; border-radius:6px; '
+                f'padding:6px 10px; margin-top:5px; display:flex; justify-content:space-between; align-items:center;">'
+                f'<div><span style="font-size:0.7rem; background:{z_theme["bg_badge"]}; color:{z_theme["text_badge"]}; '
+                f'padding:1px 5px; border-radius:3px; font-weight:700;">{zr.get("club","")}</span> '
+                f'<span style="font-weight:800; font-size:0.88rem; color:#0f172a;">{zr.get("horse_name","")}</span>'
+                f'<div style="font-size:0.74rem; color:#475569;">{zr.get("race_date","")} {zr.get("race_name","")}</div></div>'
+                f'<span style="background:#e11d48; color:white; font-size:0.72rem; font-weight:800; '
+                f'padding:2px 6px; border-radius:4px; white-space:nowrap;">⏰ {d_txt}</span></div>'
+            )
+        st.markdown(
+            f'<div style="background:#fff1f2; border:1.5px solid #f43f5e; border-left:6px solid #e11d48; '
+            f'border-radius:8px; padding:8px 12px; margin-bottom:12px;">'
+            f'<div style="font-weight:900; font-size:0.88rem; color:#9f1239;">🎁 ゼッケン申込リマインド（未申込 {len(zekken_list)}件）</div>'
+            f'{z_rows_html}</div>',
+            unsafe_allow_html=True,
+        )
+
+    # 0.5. 🎫 有馬記念 出走予定検知時の入場券（残券販売）獲得ノウハウバナー
+    if arima_ticket_alert and arima_ticket_alert.get("horses"):
+        arima_horses = arima_ticket_alert.get("horses", [])
+        arima_names_html = ""
+        for ah in arima_horses:
+            a_theme = get_club_theme(ah.get("club", ""))
+            a_date = f" ({ah['date_badge']})" if ah.get("date_badge") else ""
+            arima_names_html += (
+                f'<span style="display:inline-block; background:white; border-left:4px solid {a_theme["border"]}; '
+                f'border-radius:4px; padding:2px 7px; margin:4px 5px 0 0; font-weight:800; font-size:0.82rem; color:#0f172a;">'
+                f'{ah.get("horse_name", "")}{a_date}</span>'
+            )
+        st.markdown(
+            f'<div style="background:linear-gradient(135deg,#fff1f2 0%,#fffbeb 100%); border:1.5px solid #e11d48; '
+            f'border-left:6px solid #be123c; border-radius:8px; padding:9px 12px; margin-bottom:8px;">'
+            f'<div style="font-weight:900; font-size:0.88rem; color:#881337;">🎫 有馬記念 出走予定検知！入場券攻略ノウハウ</div>'
+            f'<div>{arima_names_html}</div>'
+            f'<div style="font-size:0.76rem; color:#4c0519; margin-top:6px; line-height:1.45;">'
+            f'通常ブラウザ必須 ／ 5分更新の3〜5秒でリロード（9:00以降固定） ／ 処理中クルクルは即リロード</div>'
+            f'</div>',
+            unsafe_allow_html=True,
+        )
+        with st.expander("📖 入場券（残券販売）攻略ノウハウ全文を見る", expanded=False):
+            st.markdown(arima_ticket_alert.get("guide_markdown", ""))
+
     # 1. 🔥 今週出走プレミアムバナー
     if this_week_horses:
         st.markdown("""

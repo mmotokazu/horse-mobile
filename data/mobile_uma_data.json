@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-24 20:15:38",
+    "last_updated": "2026-12-24 21:56:07",
     "total_active_horses": 28,
     "version": "1.0.0"
   },
@@ -2988,7 +2988,7 @@
       "weight": "431kg",
       "snippet": "栗田徹調教師「今日（木）は坂路を軽めに1本上がった後、ウッドで追い切りました。単走でしたが、下ろしがけからリズム良く走っていましたし、折り合いを欠くこともなく、道中は抱えたまま運ぶことができましたね。直線でもスッと...",
       "target_race": "1月11日 中山12R 4歳上1勝C・芝2000m",
-      "target_jockey": "",
+      "target_jockey": "荻野極騎手",
       "target_sort_key": "2027-01-11",
       "target_date_badge": "1/11",
       "races": [
@@ -3128,7 +3128,7 @@
           "surface": "芝",
           "rank": null,
           "rank_disp": "",
-          "jockey": "",
+          "jockey": "荻野極",
           "popularity": "",
           "time": "",
           "margin": "",
@@ -4090,7 +4090,7 @@
       "weight": "554kg",
       "snippet": "杉山晴紀調教師「先週末は坂路コースで併せて追い切りを行い、道中はベリルアンヴォルが重賞馬のエルトンバローズを2馬身ほど誘導する形から、最後は1馬身先着して終えています。後ろから突いてもらったことで良い形でフィニッシ...",
       "target_race": "1月5日 京都3歳新馬・ダ1800m",
-      "target_jockey": "",
+      "target_jockey": "坂井瑠星騎手",
       "target_sort_key": "2027-01-05",
       "target_date_badge": "1/5",
       "races": [
@@ -4104,7 +4104,7 @@
           "surface": "ダート",
           "rank": null,
           "rank_disp": "",
-          "jockey": "",
+          "jockey": "坂井瑠星",
           "popularity": "",
           "time": "",
           "margin": "",
